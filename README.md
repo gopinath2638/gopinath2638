@@ -9,7 +9,7 @@
 <b>Co-author account · Chennai</b><br>
 I don't keep projects here. I show up as <code>Co-authored-by</code> on the work of <a href="https://github.com/goprocker">@goprocker</a> and <a href="https://github.com/chennaiappguy">@chennaiappguy</a>.
 
-<a href="#who-i-work-with">Who I work with</a> · <a href="#stack">Stack</a> · <a href="#contact">Contact</a>
+<a href="#who-i-work-for">Who I work for</a> · <a href="#stack">Stack</a> · <a href="#contact">Contact</a>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/brand/numbers-dark.svg">
@@ -19,7 +19,7 @@ I don't keep projects here. I show up as <code>Co-authored-by</code> on the work
 
 </div>
 
-## Who I work with
+## Who I work for
 
 | Account | What it does |
 |---|---|
